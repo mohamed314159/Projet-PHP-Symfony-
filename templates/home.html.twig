@@ -1,0 +1,28 @@
+{% extends "base.html.twig" %}
+{% block title %}page d acceuil{% endblock %}
+{% block body %}<table class="table table-dark table-striped">
+  <thead>
+        <tr>
+        <th scope="col">Id</th>
+        <th scope="col">Destination</th>
+        <th scope="col">Date</th>
+        <th scope="col">Classe</th>
+        <th scope="col">Nombre d'eleves</th>
+        <th scope="col" colspan="2" style="text-align: center;">Action</th>
+        </tr>
+    </thead>
+    {% for sortie in sorties %}
+        <tr>
+        <td> {{sortie.id}}</td>
+        <td>{{sortie.destination}} </td>
+        <td> {{sortie.date|date("Y-m-d")}}</td>
+        <td>{{sortie.classe}} </td>
+        <td>{{sortie.eleves}} </td>
+        <td><a href="/modifier/{{sortie.id}}">Modifier</a> </td>
+        <td><a href="/supprimer/{{sortie.id}}">Supprimer</a> </td>
+        </tr>
+    {% endfor %}
+    <a href="/ajouta">Ajouter Admin</a>
+    </table>
+{% endblock %}
+

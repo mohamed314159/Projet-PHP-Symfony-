@@ -1,0 +1,15 @@
+{% extends "base.html.twig" %}
+  {% block title %}ajout sortie{% endblock %}
+    {% block body %}
+   
+<form action="/ajoutSortie" method="post">
+    Destination : <input type="text" name ="destination" required>
+    <br>
+    Date : <input type="date" name ="date" >
+    <br>
+    Classe : <input type="text" name ="classe" required>
+    <br>
+    Nombre d'eleves : <input type="number" name ="eleves" required>
+    <br>
+    <input type="submit" value ="Valider">
+</form>

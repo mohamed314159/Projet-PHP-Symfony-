@@ -1,0 +1,35 @@
+controllers:
+    resource: ../src/Controller/
+    type: attribute
+
+index: 
+    path: /index 
+    controller: App\Controller\Controller::index 
+
+ajoutSortie:
+    path: /ajoutSortie
+    controller: App\Controller\Controller::ajoutSortie
+
+ajout: 
+    path: /ajout 
+    controller: App\Controller\Controller::ajout
+
+Modifier:
+    path: /modifier/{id}
+    controller: App\Controller\Controller::modifier
+    
+ModifierSortie:
+    path: /modifierSortie
+    controller: App\Controller\Controller::modifierSortie
+
+Supprimer:
+    path: /supprimer/{id}
+    controller: App\Controller\Controller::supprimer
+    
+Ajouta:
+    path: /ajouta
+    controller: App\Controller\Controller::ajouta
+
+Ajoutab:
+    path: /ajoutab
+    controller: App\Controller\Controller::ajoutab

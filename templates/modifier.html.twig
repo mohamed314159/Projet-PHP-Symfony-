@@ -1,0 +1,24 @@
+{% extends "base.html.twig" %}
+{% block title %}page de modification{% endblock %}
+
+{% block body %}
+    <h6>modifier une sortie</h6>
+    <form action="/modifierSortie" method="post">
+        <div>
+        <input type="hidden"  name="id" value="{{ sortie.id }}" required>
+           Destination : <input type="text"  name="destination" value="{{ sortie.destination }}" required>
+        </div>
+        <div>
+            Date : <input type="date"  name="date" value="{{ sortie.date }}" >
+        </div>
+        <div>
+            Description : <input type="text"  name="classe" value="{{ sortie.classe }}" >
+        </div>                                                             
+        <div>
+           Quantité : <input type="number"  name="eleves" value="{{ sortie.eleves }}" required>
+        </div>
+        <div>
+            <button type="submit">Modifier</button>
+        </div>
+    </form>
+{% endblock %}
