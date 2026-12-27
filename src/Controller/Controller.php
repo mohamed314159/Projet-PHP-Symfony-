@@ -61,7 +61,7 @@ class Controller extends AbstractController
 
 
         $sortie->setDestination($destination);
-        $sortie->setDate($date);
+        $sortie->setDate(new \DateTime($date));
         $sortie->setClasse($classe);
         $sortie->setEleves($eleves);
         $entityManager->persist($sortie);

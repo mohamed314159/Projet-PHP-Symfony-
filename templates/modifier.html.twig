@@ -9,7 +9,7 @@
            Destination : <input type="text"  name="destination" value="{{ sortie.destination }}" required>
         </div>
         <div>
-            Date : <input type="date"  name="date" value="{{ sortie.date }}" >
+            Date : <input type="date"  name="date" value="{{ sortie.date|date('Y-m-d') }}" >
         </div>
         <div>
             Description : <input type="text"  name="classe" value="{{ sortie.classe }}" >
